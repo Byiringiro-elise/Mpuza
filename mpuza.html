@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mpuza - Professional Networking Platform</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="mpuza.css">
+</head>
+<body>
+    <!-- Header -->
+    <div class="header">
+        <div class="header-left">
+            <div class="logo">Mpuza</div>
+            <div class="nav-menu">
+                <div class="nav-item">
+                    <i class="fas fa-users"></i> My Network
+                    <span class="badge">10</span>
+                </div>
+                <div class="nav-item">
+                    <i class="fas fa-book"></i> Courses
+                    <span class="badge">5</span>
+                </div>
+                <div class="nav-item">
+                    <i class="fas fa-bell"></i> Notifications
+                    <span class="badge">8</span>
+                </div>
+                <div class="nav-item">
+                    <i class="fas fa-briefcase"></i> Job Alerts
+                    <span class="badge">3</span>
+                </div>
+            </div>
+        </div>
+        <div class="search-bar">
+            <input type="text" placeholder="🔍 Search...">
+        </div>
+        <div class="header-right">
+            <div class="user-menu">
+                <i class="fas fa-user-circle"></i> Me ▼
+            </div>
+            <button class="btn-refresher">Become Refresher</button>
+            <div class="switch-menu">
+                <i class="fas fa-th"></i> Switch to ▼
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Container -->
+    <div class="container">
+        <!-- Left Sidebar -->
+        <aside class="left-sidebar">
+            <div class="profile-header">
+                <div class="profile-pic">
+                    <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=200&h=200&fit=crop" alt="Profile">
+                </div>
+            </div>
+            <div class="profile-info">
+                <div class="profile-name">kalisa Felix</div>
+                <div class="profile-desc">Briefly describe who you are</div>
+            </div>
+            <ul class="sidebar-menu">
+                <li>
+                    <span class="menu-text"><i class="fas fa-eye"></i> My profile viewer</span>
+                    <span class="menu-count">68</span>
+                </li>
+                <li>
+                    <span class="menu-text"><i class="fas fa-file-alt"></i> Job application</span>
+                    <span class="menu-count">13</span>
+                </li>
+                <li>
+                    <span class="menu-text"><i class="fas fa-user-tie"></i> Recruiter interviewed</span>
+                    <span class="menu-count">0</span>
+                </li>
+                <li>
+                    <span class="menu-text"><i class="fas fa-star"></i> Saved favourite offers</span>
+                    <span class="menu-count">21</span>
+                </li>
+            </ul>
+            <div class="company-section">
+                <div class="section-title">Company Page info</div>
+                <div class="company-logo">
+                    <img src="https://i.pinimg.com/736x/67/35/6e/67356e4160cbfbe604d71050bbf3526e.jpg" alt="Airtel">
+                </div>
+                <div class="stat-item">
+                    <span><i class="fas fa-chart-line"></i> Page visitors today</span>
+                    <span class="stat-count">99</span>
+                </div>
+                <div class="stat-item">
+                    <span><i class="fas fa-user-plus"></i> Page followers today</span>
+                    <span class="stat-count">47</span>
+                </div>
+                <div class="stat-item">
+                    <span><i class="fas fa-users"></i> Applicants show interests</span>
+                    <span class="stat-count">11</span>
+                </div>
+                <div class="create-btn">
+                    <i class="fas fa-plus"></i> Create company page
+                </div>
+            </div>
+            <div class="company-section">
+                <div class="section-title">Professional Group</div>
+                <div class="create-btn">
+                    <i class="fas fa-users"></i> Create new group
+                </div>
+            </div>
+        </aside>
+
+        <!-- Center Content -->
+        <main class="center-content">
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px;background: #fff; padding: 20px;border-radius: 5px;">
+                    <h2 style="font-size: 18px;">Home</h2>
+                    <i class="fas fa-thumbtack" style="color: #3498db;"></i>
+                </div>
+
+             <div class="post-creator">                
+                <div class="post-header">
+                    <div class="post-avatar"><img src="Portrait (1).png" alt=""></div>
+                    <div class="post-input-area">
+                        <input type="text" class="post-input" placeholder="I have a Job, I can post to support Jobless !">
+                        <div class="followers-link">
+                            <i class="fas fa-users"></i> Your Followers ▼
+                        </div>
+                    </div>
+                </div>
+                <hr style="opacity: .40;">
+                <div class="post-actions">
+                    <div class="wallet-display">
+                        <i class="fas fa-wallet"></i> US$ 99.99 ▼
+                    </div>
+                    <button class="post-btn">Post</button>
+                    <div class="jobless-count">16,000 Jobless</div>
+                </div>
+            </div>
+
+            <div class="job-cards">
+                <div class="job-card">
+                    <div class="company-icon">
+                        <!-- <i class="fas fa-broadcast-tower" style="color: #e74c3c;"></i> -->
+                         <img src="https://upload.wikimedia.org/wikipedia/commons/f/fb/Bharti_Airtel_Logo.svg" alt="" width="40px" height="40px">
+                    </div>
+                    <div class="company-name">
+                        Airtel Ltd. <i class="fas fa-check-circle verified-icon"></i>
+                    </div>
+                    <div class="job-title">Network & System Administrator</div>
+                    <div class="company-location">Airtel Ltd is in Muhanga</div>
+                    <button class="urgent-hiring">Urgent Hiring !</button>
+                </div>
+                <div class="job-card">
+                    <div class="company-icon" style="background: #dfe6e9;">
+                        <!-- <i class="fas fa-microphone" style="color: #2d3436;"></i> -->
+                         <img src="https://www.shutterstock.com/image-vector/bold-eagle-head-logo-vector-600nw-2607968941.jpg" alt="" width="60px" height="60px">
+                    </div>
+                    <div class="company-name">
+                        Twapela <i class="fas fa-check-circle verified-icon"></i>
+                    </div>
+                    <div class="job-title">Machine Learning Engineer</div>
+                    <div class="company-location">Twapela is in Muhamma...</div>
+                    <button class="urgent-hiring">Urgent Hiring !</button>
+                </div>
+                <div class="job-card">
+                    <div class="company-icon" style="background: #fab1a0;">
+                        <!-- <i class="fas fa-shopping-bag" style="color: #d63031;"></i> -->
+                         <img src="https://media.licdn.com/dms/image/v2/D4D0BAQHNeH2tvMlAXw/company-logo_200_200/B4DZWeLYMYHkAI-/0/1742115538761/mpuza_logo?e=2147483647&v=beta&t=qiRi-rNEFqJSoFmKs7VVwUbYgnhA8tDEuqjgGiMTKbI" alt="" width="60px" height="60px">
+                    </div>
+                    <div class="company-name">
+                        Mpuza, Inc. <i class="fas fa-check-circle verified-icon"></i>
+                    </div>
+                    <div class="job-title">Legal Officer</div>
+                    <div class="company-location">Mpuza is located just...</div>
+                    <button class="urgent-hiring">Urgent Hiring !</button>
+                </div>
+            </div>
+
+            <div class="job-listing">
+                <div class="follow-btn">
+                                <i class="fas fa-user-plus"></i> Follow
+                            </div>
+                <div style="background: linear-gradient(to right, #56ccf2, #2f80ed); height: 15px; border-radius: 5px; margin-bottom: 20px;width: 30%;"></div>
+                <div class="job-listing-header">
+                    <!-- <div class="listing-logo">
+                        <i class="fas fa-circle" style="color: #3498db; font-size: 30px;"></i>
+                    </div> -->
+                    <div class="listing-info">
+                        <div>
+                            <div class="listing-company">
+                                <i class="fas fa-circle" style="color: #3498db; font-size: 8px;"></i> <span style="font-size: 18px;">3 Vacant Positions</span>
+                            </div>
+                            
+                        </div>
+                    </div>
+                </div>
+                <div class="job-details">
+                    <div class="detail-item">
+                        <i class="fas fa-circle" style="color: #3498db;"></i>
+                        <span>1 Year of Experience</span>
+                    </div>
+                </div>
+                <div class="time-counter">
+                    <div class="time-unit">
+                        <div class="time-value">04</div>
+                        <div class="time-label">Days</div>
+                    </div>
+                    <div class="time-unit">
+                        <div class="time-value">08</div>
+                        <div class="time-label">Hours</div>
+                    </div>
+                    <div class="time-unit">
+                        <div class="time-value">44</div>
+                        <div class="time-label">Minutes</div>
+                    </div>
+                </div>
+                <div class="action-buttons">
+                    <button class="action-btn like-btn">
+                        <i class="fas fa-heart"></i> Like
+                    </button>
+                    <button class="action-btn">
+                        <i class="far fa-comment"></i> Comment
+                    </button>
+                    <button class="action-btn">
+                        <i class="fas fa-share"></i> Share
+                    </button>
+                    <button class="action-btn">
+                        <i class="far fa-star"></i> Favourite
+                    </button>
+                </div>
+            </div>
+
+            <div class="job-listing">
+                <div class="job-listing-header">
+                    <div class="listing-logo" style="background: #e8f5e9;">
+                        <i class="fas fa-leaf" style="color: #4caf50; font-size: 30px;"></i>
+                    </div>
+                    <div class="listing-info">
+                        <div>
+                            <div class="listing-company">
+                                One Acre Fund <i class="fas fa-check-circle verified-icon"></i>
+                            </div>
+                            <div class="follow-btn">
+                                <i class="fas fa-user-plus"></i> Follow
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="job-details">
+                    <div class="detail-item">
+                        <i class="fas fa-circle" style="color: #3498db;"></i>
+                        <span>3 Vacant Positions</span>
+                    </div>
+                </div>
+                <div class="job-details">
+                    <div class="detail-item">
+                        <i class="fas fa-circle" style="color: #3498db;"></i>
+                        <span>1 Year of Experience</span>
+                    </div>
+                </div>
+                <div class="job-details">
+                    <div class="detail-item">
+                        <i class="fas fa-circle" style="color: #3498db;"></i>
+                        <span>Bachelor Degree in Software Engineering</span>
+                    </div>
+                </div>
+                <div class="time-counter">
+                    <div class="time-unit">
+                        <div class="time-value">04</div>
+                        <div class="time-label">Days</div>
+                    </div>
+                    <div class="time-unit">
+                        <div class="time-value">08</div>
+                        <div class="time-label">Hours</div>
+                    </div>
+                    <div class="time-unit">
+                        <div class="time-value">44</div>
+                        <div class="time-label">Minutes</div>
+                    </div>
+                </div>
+                <div class="action-buttons">
+                    <button class="action-btn like-btn">
+                        <i class="fas fa-heart"></i> Like
+                    </button>
+                    <button class="action-btn">
+                        <i class="far fa-comment"></i> Comment
+                    </button>
+                    <button class="action-btn">
+                        <i class="fas fa-share"></i> Share
+                    </button>
+                    <button class="action-btn">
+                        <i class="far fa-star"></i> Favourite
+                    </button>
+                </div>
+            </div>
+        </main>
+
+        <!-- Right Sidebar -->
+        <aside class="right-sidebar">
+            <div class="featured-section">
+
+                <div class="right">
+                    <img src="https://thumbs.dreamstime.com/b/cartoon-princess-character-portrait-beautiful-queen-tiara-gown-vibrant-adorned-sparkling-elegant-385988207.jpg"alt="">
+                    <span>We appreciate you</span>
+                </div>
+                <div class="left">
+                    <div class="leeee">
+                    <div class="favourite"><h1><i class="fas fa-star" style="color: #fff;"></i>Favourited job</h1></div>
+                    <div class="fav-bottom"><span>Click on interested Job <strong>Favourite icon</strong> To save it here to enable quick access!</span></div>
+                    </div>
+                    <div class="ifoto"><img src="https://www.pixcrafter.com/wp-content/uploads/2023/05/vector-delivery-boy-illustration.jpg" width="100px" height="100px" alt="">
+                        <span>Revive your dreams</span>
+                    </div>
+                </div>
+
+                <!-- <div class="featured-header">
+                    <i class="fas fa-star"></i> Favourited Jobs
+                </div>
+                <div class="favorite-text" style="margin-bottom: 15px; text-align: center; color: #666; font-size: 11px;">
+                    Click on interested Job Favourite icon<br>To save it here to enable quick access !
+                </div>
+                <div class="featured-user">
+                    <div class="featured-avatar">
+                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=200&h=200&fit=crop" alt="Featured User">
+                    </div>
+                    <div class="featured-badge">
+                        <img src="https://img.icons8.com/color/96/crown.png" alt="Crown Badge">
+                    </div>
+                    <div class="featured-name">Be celebrate you financially !</div>
+                    <div class="featured-banner">
+                        <img src="https://via.placeholder.com/320x100/9b59b6/ffffff?text=Let+us+crown+your+dream" alt="Banner">
+                    </div>
+                </div> -->
+            </div>
+
+             <div class="job-detail-header">
+                    <div class="job-company-info">
+                        <div class="job-company-logo">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/f/fb/Bharti_Airtel_Logo.svg" width="40" height="40" alt="">
+                            <!-- <i class="fas fa-signal" style="color: white; font-size: 24px;"></i> -->
+                        </div>
+                        <div class="job-company-details">
+                            <div class="job-company-name">                                
+                                <i class="fas fa-signal" style="color: #e74c3c"></i><span style="font-size: 1.3em;">Airtel Rwanda</span>                            </div>
+                            <div class="job-category"><span style="font-size: 1.2em;">
+                                Network & System Administrator [Full-Time]<br>
+                                Telecommunication</span>
+                            </div>
+                            
+                             <div class="job-timer">
+                                <div class="favorite-star" style="background: rgb(215, 123, 123);border-radius: 50px;">
+                                    <i class="fas fa-star"></i>
+                                </div>
+
+                                <div class="time-unit">
+                                    <div class="time-value">04</div>
+                                    <div class="time-label">Days</div>
+                                </div>
+                                <div class="time-unit">
+                                    <div class="time-value">08</div>
+                                    <div class="time-label">Hours</div>
+                                </div>
+                                <div class="time-unit">
+                                    <div class="time-value">44</div>
+                                    <div class="time-label">Minutes</div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                    <button class="close-btn">×</button>
+                </div>
+
+            <div class="job-detail-card">
+
+                <div class="job-details-content">
+                    <div class="job-section">
+                        <h3>Job Description</h3>
+                        <p>This job will be based in Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                    </div>
+
+                    <div class="job-section">
+                        <h3>Number of Positions</h3>
+                        <ul>
+                            <li>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</li>
+                        </ul>
+                    </div>
+
+                    <div class="job-section">
+                        <h3>Direct Supervisor</h3>
+                        <ul>
+                            <li>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</li>
+                        </ul>
+                    </div>
+                    <div class="job-section">
+                        <h3>Duties and Responsibilities</h3>
+                        <ul>
+                            <li>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</li>
+                            <li>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</li>
+                            <li>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</li>
+                        </ul>
+                    </div>
+                    <div class="job-section">
+                        <h3>Qualifications</h3>
+                        <ul>
+                            <li>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</li>
+                            <li>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</li>
+                        </ul>
+                    </div>
+                    <div class="job-section">
+                        <h3>Experience</h3>
+                        <ul>
+                            <li>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</li>
+                        </ul>
+                    </div>
+
+                    <div class="job-section">
+                        <h3>Certificate</h3>
+                        <ul>
+                            <li>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </aside>
+    </div>
+</body>
+</html>
